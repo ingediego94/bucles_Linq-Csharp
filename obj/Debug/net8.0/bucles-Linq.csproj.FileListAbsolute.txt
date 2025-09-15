@@ -1,0 +1,14 @@
+F:\Programacion\RIWI\bucles-Linq\bin\Debug\net8.0\bucles-Linq.exe
+F:\Programacion\RIWI\bucles-Linq\bin\Debug\net8.0\bucles-Linq.deps.json
+F:\Programacion\RIWI\bucles-Linq\bin\Debug\net8.0\bucles-Linq.runtimeconfig.json
+F:\Programacion\RIWI\bucles-Linq\bin\Debug\net8.0\bucles-Linq.dll
+F:\Programacion\RIWI\bucles-Linq\bin\Debug\net8.0\bucles-Linq.pdb
+F:\Programacion\RIWI\bucles-Linq\obj\Debug\net8.0\bucles-Linq.GeneratedMSBuildEditorConfig.editorconfig
+F:\Programacion\RIWI\bucles-Linq\obj\Debug\net8.0\bucles-Linq.AssemblyInfoInputs.cache
+F:\Programacion\RIWI\bucles-Linq\obj\Debug\net8.0\bucles-Linq.AssemblyInfo.cs
+F:\Programacion\RIWI\bucles-Linq\obj\Debug\net8.0\bucles-Linq.csproj.CoreCompileInputs.cache
+F:\Programacion\RIWI\bucles-Linq\obj\Debug\net8.0\bucles-Linq.dll
+F:\Programacion\RIWI\bucles-Linq\obj\Debug\net8.0\refint\bucles-Linq.dll
+F:\Programacion\RIWI\bucles-Linq\obj\Debug\net8.0\bucles-Linq.pdb
+F:\Programacion\RIWI\bucles-Linq\obj\Debug\net8.0\bucles-Linq.genruntimeconfig.cache
+F:\Programacion\RIWI\bucles-Linq\obj\Debug\net8.0\ref\bucles-Linq.dll
